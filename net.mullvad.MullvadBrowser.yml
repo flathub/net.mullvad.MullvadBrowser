@@ -34,8 +34,7 @@ finish-args:
   # Wi-Fi scanner
   - --system-talk-name=org.freedesktop.NetworkManager
   - --filesystem=xdg-download:create
-  # the author doesn't control the domain mozilla.org
-  - --own-name=org.mozilla.mullvadbrowser.*
+  - --own-name=net.mullvad.mullvadbrowser.*
   # Player widget: https://gitlab.torproject.org/tpo/applications/mullvad-browser/-/blob/497b87ad9c0af590c418df414024f13bab6a16c6/widget/gtk/MPRISServiceHandler.h#L19
   - --own-name=org.mpris.MediaPlayer2.firefox.*
 
@@ -64,8 +63,8 @@ modules:
         "Mullvad Browser"
     sources:
       - type: archive
-        url: https://cdn.mullvad.net/browser/16.0/mullvad-browser-linux-x86_64-16.0.tar.xz
-        sha256: aa571c6dc00aad214af9a92e414f3a6bd9e12139b4819f5af2f3aaaa3d9f4aa3
+        url: https://cdn.mullvad.net/browser/16.0.3/mullvad-browser-linux-x86_64-16.0.3.tar.xz
+        sha256: 73deadb98edae3ca88d6607681bd904e9cba61efd429386970e2ee5749f86bed
         only-arches: [x86_64]
         x-checker-data:
           type: json
@@ -74,8 +73,8 @@ modules:
           url-query: .binary
           is-main-source: true
       - type: archive
-        url: https://cdn.mullvad.net/browser/16.0/mullvad-browser-linux-aarch64-16.0.tar.xz
-        sha256: 7fda41ffe4c2d732a544f55092ef483128c224a2aa4680d863e793c75e03b3d9
+        url: https://cdn.mullvad.net/browser/16.0.3/mullvad-browser-linux-aarch64-16.0.3.tar.xz
+        sha256: 88acbf4c731932a2f38246d7b53d2ebea82e0683a8c4d43dd332bd3403ecb862
         only-arches: [aarch64]
         x-checker-data:
           type: json
