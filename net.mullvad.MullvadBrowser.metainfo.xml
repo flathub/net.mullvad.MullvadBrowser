@@ -7,7 +7,6 @@
     <name>Mullvad Browser</name>
     <summary>Free the internet from mass surveillance</summary>
     <description>
-        <p>**This is a community package of Mullvad Browser and not officially supported by Mullvad VPN AB.**</p>
         <p>
             The Mullvad Browser is a privacy-focused web browser developed in a collaboration
             between Mullvad VPN and the Tor Project. It’s designed to minimize tracking and
@@ -48,8 +47,29 @@
     </content_rating>
 
     <releases>
-        <release version="15.0.21" date="2026-09-01">
+        <release version="16.0.3" date="2026-11-24">
             <description></description>
+        </release>
+        <release version="16.0.2" date="2026-11-16">
+            <description/>
+        </release>
+        <release version="16.0.1" date="2026-11-09">
+            <description/>
+        </release>
+        <release version="16.0" date="2026-10-28">
+            <description/>
+        </release>
+        <release version="15.0.25" date="2026-10-11">
+            <description/>
+        </release>
+        <release version="15.0.24" date="2026-09-28">
+            <description/>
+        </release>
+        <release version="15.0.23" date="2026-09-14">
+            <description/>
+        </release>
+        <release version="15.0.21" date="2026-09-01">
+            <description/>
         </release>
         <release version="15.0.20" date="2026-08-17">
             <description/>

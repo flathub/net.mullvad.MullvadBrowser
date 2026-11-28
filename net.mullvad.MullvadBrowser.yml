@@ -1,6 +1,6 @@
 app-id: net.mullvad.MullvadBrowser
 runtime: org.freedesktop.Platform
-runtime-version: &sdk-version '25.08'
+runtime-version: &sdk-version '26.08'
 sdk: org.freedesktop.Sdk
 base: org.mozilla.firefox.BaseApp
 base-version: *sdk-version
@@ -34,8 +34,7 @@ finish-args:
   # Wi-Fi scanner
   - --system-talk-name=org.freedesktop.NetworkManager
   - --filesystem=xdg-download:create
-  # the author doesn't control the domain mozilla.org
-  - --own-name=org.mozilla.mullvadbrowser.*
+  - --own-name=net.mullvad.mullvadbrowser.*
   # Player widget: https://gitlab.torproject.org/tpo/applications/mullvad-browser/-/blob/497b87ad9c0af590c418df414024f13bab6a16c6/widget/gtk/MPRISServiceHandler.h#L19
   - --own-name=org.mpris.MediaPlayer2.firefox.*
 
@@ -64,11 +63,22 @@ modules:
         "Mullvad Browser"
     sources:
       - type: archive
-        url: https://cdn.mullvad.net/browser/15.0.21/mullvad-browser-linux-x86_64-15.0.21.tar.xz
-        sha256: 2c7bff858fda6e6cbbffc9ec3642a2c0987e4af44bcc43bdedf34dbcfb985d0a
+        url: https://cdn.mullvad.net/browser/16.0.3/mullvad-browser-linux-x86_64-16.0.3.tar.xz
+        sha256: 73deadb98edae3ca88d6607681bd904e9cba61efd429386970e2ee5749f86bed
+        only-arches: [x86_64]
         x-checker-data:
           type: json
           url: https://cdn.mullvad.net/browser/update_responses/update_1/release/download-linux-x86_64.json
+          version-query: .version
+          url-query: .binary
+          is-main-source: true
+      - type: archive
+        url: https://cdn.mullvad.net/browser/16.0.3/mullvad-browser-linux-aarch64-16.0.3.tar.xz
+        sha256: 88acbf4c731932a2f38246d7b53d2ebea82e0683a8c4d43dd332bd3403ecb862
+        only-arches: [aarch64]
+        x-checker-data:
+          type: json
+          url: https://cdn.mullvad.net/browser/update_responses/update_1/release/download-linux-aarch64.json
           version-query: .version
           url-query: .binary
           is-main-source: true
