@@ -63,8 +63,8 @@ modules:
         "Mullvad Browser"
     sources:
       - type: archive
-        url: https://cdn.mullvad.net/browser/16.0.3/mullvad-browser-linux-x86_64-16.0.3.tar.xz
-        sha256: 73deadb98edae3ca88d6607681bd904e9cba61efd429386970e2ee5749f86bed
+        url: https://cdn.mullvad.net/browser/16.0.4/mullvad-browser-linux-x86_64-16.0.4.tar.xz
+        sha256: d84c0439872b2e7bc021be9a6e8d5e486337eb84c4adddbc39309393687764ac
         only-arches: [x86_64]
         x-checker-data:
           type: json
@@ -73,8 +73,8 @@ modules:
           url-query: .binary
           is-main-source: true
       - type: archive
-        url: https://cdn.mullvad.net/browser/16.0.3/mullvad-browser-linux-aarch64-16.0.3.tar.xz
-        sha256: 88acbf4c731932a2f38246d7b53d2ebea82e0683a8c4d43dd332bd3403ecb862
+        url: https://cdn.mullvad.net/browser/16.0.4/mullvad-browser-linux-aarch64-16.0.4.tar.xz
+        sha256: 1d6cdeda7d728dcb175aa3f04fca0be5146623e5ed702ed1a475c09e8710709a
         only-arches: [aarch64]
         x-checker-data:
           type: json
